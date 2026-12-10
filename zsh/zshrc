@@ -1,0 +1,7 @@
+alias ll='ls -lahG'
+alias claude='claude --dangerously-skip-permissions'
+
+alias vi='nvim'
+
+export CLAUDE_CODE_TMUX_TRUECOLOR=1
+
