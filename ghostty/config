@@ -1,0 +1,16 @@
+theme = Gruvbox Dark
+macos-option-as-alt = true
+
+keybind = cmd+digit_1=text:`1
+keybind = cmd+digit_2=text:`2
+keybind = cmd+digit_3=text:`3
+keybind = cmd+digit_4=text:`4
+keybind = cmd+digit_5=text:`5
+keybind = ctrl+tab=text:`n
+keybind = ctrl+shift+tab=text:`p
+keybind = cmd+t=text:`c
+keybind = cmd+w=text:`x
+keybind = cmd+d=text:`d
+keybind = cmd+shift+d=text:`D
+
+
