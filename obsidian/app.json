@@ -1,0 +1,28 @@
+{
+  "vimMode": true,
+  "showLineNumber": true,
+  "newFileLocation": "root",
+  "alwaysUpdateLinks": true,
+  "mobileToolbarCommands": [
+    "insert-current-date",
+    "editor:toggle-checklist-status",
+    "editor:indent-list",
+    "editor:unindent-list",
+    "editor:swap-line-up",
+    "editor:swap-line-down",
+    "editor:undo",
+    "editor:redo",
+    "editor:cut",
+    "editor:copy",
+    "editor:paste",
+    "editor:insert-wikilink",
+    "editor:toggle-keyboard",
+    "editor:configure-toolbar"
+  ],
+  "mobilePullAction": "daily-notes",
+  "promptDelete": false,
+  "spellcheck": false,
+  "showUnsupportedFiles": true,
+  "readableLineLength": false,
+  "tabSize": 2
+}
